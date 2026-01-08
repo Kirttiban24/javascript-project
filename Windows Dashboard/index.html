@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Windows 11 Taskbar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- DESKTOP (empty for now) -->
+    <div class="desktop">
+        <div class="start-menu">
+            <p>Settings</p>
+            <p>File Explorer</p>
+            <p>Shut Down</p>
+        </div>
+
+        <!-- RIGHT CLICK MENU -->
+        <div class="context-menu">
+            <p>Refresh</p>
+            <p>Customize</p>
+        </div>
+
+        <!-- DESKTOP ICONS -->
+        <div class="desktop-icons">
+            <div class="icon desktop-icon" id="folderIcon">
+              <img src="folder.png">
+              <span>Folder</span>
+           </div>
+
+            <div class="icon desktop-icon" id="recycleIcon">
+                <img src="recycling.png">
+                <span>Recycle Bin</span>
+            </div>
+        </div>
+        <!-- FOLDER WINDOW -->
+        <div class="window">
+            <div class="window-header">
+                <span>📁 Folder</span>
+                <button class="close-folder">✖</button>
+            </div>
+            <div class="window-body">
+                This folder is empty
+            </div>
+        </div>
+
+    </div>
+
+    <!-- TASKBAR -->
+    <div class="taskbar">
+        <!-- LEFT : WEATHER -->
+        <div class="taskbar-left">
+            <img src="moon.png" alt="weather">
+            <div>
+                <div class="temp">14°C</div>
+                <div class="weather-text">Clear</div>
+            </div>
+        </div>
+
+        <!-- CENTER -->
+        <div class="taskbar-center">
+            <img src="menu.png" class="icon" id="startBtn">
+
+            <div class="search-box">
+                <img src="search.png">
+                <span>Search</span>
+            </div>
+
+            <img src="explorer.png" class="icon taskbar-icon">
+            <img src="firefox.png" class="icon taskbar-icon">
+            <img src="vs code.png" class="icon taskbar-icon">
+            <img src="chrome.png" class="icon taskbar-icon">
+        </div>
+
+        <!-- RIGHT : SYSTEM TRAY -->
+        <div class="taskbar-right">
+            <span class="lang">ENG</span>
+            <img src="wifi.png">
+            <img src="volume.png">
+            <img src="battery.png">
+
+            <div class="time">
+                <span id="time">09:27 PM</span>
+                <span id="date">06-01-26</span>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
